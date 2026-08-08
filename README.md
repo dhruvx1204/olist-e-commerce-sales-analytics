@@ -68,7 +68,7 @@ This distinction is intentional and is documented in the SQL.
 From this folder:
 
 ```bash
-python -m venv .venv
+.venv\Scripts\activate
 ```
 
 Activate the environment:
