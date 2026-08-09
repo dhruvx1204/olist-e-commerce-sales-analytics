@@ -9,6 +9,7 @@ A recruiter-ready Data Analyst portfolio project using the **original Olist Braz
 - **Visualization:** Plotly interactive charts
 - **Dashboarding:** Streamlit layout, KPI cards, filters and business insights
 - **Business thinking:** revenue, orders, AOV, customers, category performance, geography and payment behavior
+- Dataset: This project uses the public Olist Brazilian E-Commerce dataset. The raw CSV files are not included in this repository due to repository size. Download the dataset and place the CSV files inside the data/ directory before running the dashboard.(dataset link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
 ## Dashboard
 
